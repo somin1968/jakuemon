@@ -1,6 +1,6 @@
 # application: jakuemon
 # version: 2-1
-runtime: go123
+runtime: go126
 
 handlers:
 - url: /api/.*
